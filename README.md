@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-VARL831112MASZSR09
+VARL831112MASZSR09
